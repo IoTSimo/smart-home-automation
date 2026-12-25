@@ -1,0 +1,17 @@
+# Arduino build files
+*.hex
+*.elf
+*.eep
+*.bin
+*.o
+*.d
+
+# Arduino IDE temporary files
+build/
+*.tmp
+*.bak
+
+# Windows files
+Thumbs.db
+Desktop.ini
+.DS_Store
